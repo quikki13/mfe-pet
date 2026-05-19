@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+
+# build and cache
+dist/
+build/
+.turbo/
+
+# environment
+.env
+.env.local
+
+# logs
+npm-debug.log*
